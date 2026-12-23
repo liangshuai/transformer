@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="500" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">同一组分数，不同的温度</text>
+<text x="28" y="73" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">“小猫喜欢吃”之后</text>
+<rect x="28" y="96" width="322" height="180" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="44" y="124" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">温度 0.2</text>
+<text x="66" y="159.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">鱼</text>
+<rect x="78" y="142.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="142.6" width="194.792" height="19.8" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="286" y="158.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">99.4%</text>
+<text x="66" y="192.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">肉</text>
+<rect x="78" y="175.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="175.6" width="2" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="286" y="191.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.6%</text>
+<text x="66" y="225.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">虾</text>
+<rect x="78" y="208.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="208.6" width="2" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="286" y="224.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.0%</text>
+<text x="66" y="258.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">骨</text>
+<rect x="78" y="241.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="241.6" width="2" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="286" y="257.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.0%</text>
+<rect x="370" y="96" width="322" height="180" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="386" y="124" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">温度 0.5</text>
+<text x="408" y="159.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">鱼</text>
+<rect x="420" y="142.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="142.6" width="169.273" height="19.8" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="628" y="158.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">86.4%</text>
+<text x="408" y="192.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">肉</text>
+<rect x="420" y="175.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="175.6" width="21.9694" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="628" y="191.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">11.2%</text>
+<text x="408" y="225.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">虾</text>
+<rect x="420" y="208.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="208.6" width="4.75568" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="628" y="224.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">2.4%</text>
+<text x="408" y="258.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">骨</text>
+<rect x="420" y="241.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="241.6" width="2" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="628" y="257.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.0%</text>
+<rect x="28" y="292" width="322" height="180" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="44" y="320" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">温度 1</text>
+<text x="334" y="320" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">模型原本的概率</text>
+<text x="66" y="355.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">鱼</text>
+<rect x="78" y="338.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="338.6" width="127.712" height="19.8" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="286" y="354.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">65.2%</text>
+<text x="66" y="388.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">肉</text>
+<rect x="78" y="371.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="371.6" width="46.0095" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="286" y="387.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">23.5%</text>
+<text x="66" y="421.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">虾</text>
+<rect x="78" y="404.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="404.6" width="21.4064" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="286" y="420.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">10.9%</text>
+<text x="66" y="454.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">骨</text>
+<rect x="78" y="437.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="78" y="437.6" width="2" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="286" y="453.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.2%</text>
+<rect x="370" y="292" width="322" height="180" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="386" y="320" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">温度 2</text>
+<text x="408" y="355.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">鱼</text>
+<rect x="420" y="338.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="338.6" width="76.8991" height="19.8" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="628" y="354.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">39.2%</text>
+<text x="408" y="388.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">肉</text>
+<rect x="420" y="371.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="371.6" width="46.1561" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="628" y="387.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">23.5%</text>
+<text x="408" y="421.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">虾</text>
+<rect x="420" y="404.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="404.6" width="31.4831" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="628" y="420.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">16.1%</text>
+<text x="408" y="454.34" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">骨</text>
+<rect x="420" y="437.6" width="196" height="19.8" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="437.6" width="4.38853" height="19.8" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="628" y="453.77" font-size="17.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">2.2%</text>
+</svg>

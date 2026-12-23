@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="400" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">参数量：每一格是十倍</text>
+<path d="M233 78L233 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<path d="M287 78L287 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<path d="M341 78L341 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<path d="M395 78L395 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<path d="M449 78L449 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<path d="M503 78L503 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<path d="M557 78L557 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<path d="M611 78L611 350" fill="none" stroke="#d8dade" stroke-width="1" stroke-linejoin="round"/>
+<text x="287" y="376.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">百万</text>
+<text x="395" y="376.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">一亿</text>
+<text x="503" y="376.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">百亿</text>
+<text x="611" y="376.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">万亿</text>
+<text x="192" y="115" font-size="19" fill="#1d1d1f" text-anchor="end" font-weight="700" xml:space="preserve">小模型</text>
+<rect x="206" y="92" width="29.4424" height="34" rx="4" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="245.442" y="116" font-size="19" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">11 万</text>
+<text x="192" y="168" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">GPT-2（最小一款）</text>
+<rect x="206" y="145" width="194.045" height="34" rx="4" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="410.045" y="169" font-size="19" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">1.24 亿</text>
+<text x="192" y="221" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">Qwen3.5-0.8B</text>
+<rect x="206" y="198" width="237.767" height="34" rx="4" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="453.767" y="222" font-size="19" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">约 8 亿</text>
+<text x="192" y="274" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">GPT-3</text>
+<rect x="206" y="251" width="364.124" height="34" rx="4" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="560.124" y="275" font-size="19" fill="#1d1d1f" text-anchor="end" font-weight="700" xml:space="preserve">1750 亿</text>
+<text x="192" y="327" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">DeepSeek-V4-Pro</text>
+<rect x="206" y="304" width="416.022" height="34" rx="4" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="612.022" y="328" font-size="19" fill="#1d1d1f" text-anchor="end" font-weight="700" xml:space="preserve">1.6 万亿</text>
+</svg>

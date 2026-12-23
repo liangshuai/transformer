@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="560" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">关掉一个头，哪种能力受损</text>
+<text x="258" y="104.48" font-size="18" fill="#5f5f65" text-anchor="middle" xml:space="preserve">国家→首都</text>
+<text x="382" y="104.48" font-size="18" fill="#5f5f65" text-anchor="middle" xml:space="preserve">首都→国家</text>
+<text x="506" y="104.48" font-size="18" fill="#5f5f65" text-anchor="middle" xml:space="preserve">天气→带什么</text>
+<text x="630" y="104.48" font-size="18" fill="#5f5f65" text-anchor="middle" xml:space="preserve">谁吃了什么</text>
+<text x="178" y="152" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 1 层　头 1</text>
+<rect x="198" y="122" width="119" height="45" rx="5" fill="#fef8f5" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="152.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">96%</text>
+<rect x="322" y="122" width="119" height="45" rx="5" fill="#fef1ec" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="152.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">92%</text>
+<rect x="446" y="122" width="119" height="45" rx="5" fill="#f37d52" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="152.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700" xml:space="preserve">25%</text>
+<rect x="570" y="122" width="119" height="45" rx="5" fill="#f7a88c" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="152.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">50%</text>
+<text x="178" y="202" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 1 层　头 2</text>
+<rect x="198" y="172" width="119" height="45" rx="5" fill="#fbd4c5" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="202.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">75%</text>
+<rect x="322" y="172" width="119" height="45" rx="5" fill="#fef1ec" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="202.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">92%</text>
+<rect x="446" y="172" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="202.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="570" y="172" width="119" height="45" rx="5" fill="#fef5f2" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="202.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">94%</text>
+<text x="178" y="252" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 1 层　头 3</text>
+<rect x="198" y="222" width="119" height="45" rx="5" fill="#f26f3e" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="252.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700" xml:space="preserve">17%</text>
+<rect x="322" y="222" width="119" height="45" rx="5" fill="#fce2d9" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="252.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">83%</text>
+<rect x="446" y="222" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="252.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="570" y="222" width="119" height="45" rx="5" fill="#fdece6" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="252.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">89%</text>
+<text x="178" y="302" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 1 层　头 4</text>
+<rect x="198" y="272" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="302.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="322" y="272" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="302.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="446" y="272" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="302.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="570" y="272" width="119" height="45" rx="5" fill="#fce2d9" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="302.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">84%</text>
+<text x="178" y="366" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 2 层　头 1</text>
+<rect x="198" y="336" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="366.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="322" y="336" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="366.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="446" y="336" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="366.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="570" y="336" width="119" height="45" rx="5" fill="#fffcfa" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="366.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">98%</text>
+<text x="178" y="416" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 2 层　头 2</text>
+<rect x="198" y="386" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="416.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="322" y="386" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="416.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="446" y="386" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="416.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="570" y="386" width="119" height="45" rx="5" fill="#fde8e1" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="416.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">87%</text>
+<text x="178" y="466" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 2 层　头 3</text>
+<rect x="198" y="436" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="466.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="322" y="436" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="466.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="446" y="436" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="466.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="570" y="436" width="119" height="45" rx="5" fill="#facbba" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="466.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">70%</text>
+<text x="178" y="516" font-size="19" fill="#1d1d1f" text-anchor="end" xml:space="preserve">第 2 层　头 4</text>
+<rect x="198" y="486" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="257" y="516.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="322" y="486" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="381" y="516.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="446" y="486" width="119" height="45" rx="5" fill="#ffffff" stroke="#dfe1e5" stroke-width="1"/>
+<text x="505" y="516.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">100%</text>
+<rect x="570" y="486" width="119" height="45" rx="5" fill="#fef3ef" stroke="#dfe1e5" stroke-width="1"/>
+<text x="629" y="516.2" font-size="20" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">93%</text>
+</svg>

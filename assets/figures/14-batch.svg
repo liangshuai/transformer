@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="380" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">错开一位，题目和答案就都有了</text>
+<text x="28" y="128" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">输入</text>
+<text x="28" y="268" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">答案</text>
+<rect x="92" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="122" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">｜</text>
+<path d="M122 152L122 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="92" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="122" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">越</text>
+<rect x="167" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="197" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">越</text>
+<path d="M197 152L197 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="167" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="197" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">南</text>
+<rect x="242" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="272" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">南</text>
+<path d="M272 152L272 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="242" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="272" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">的</text>
+<rect x="317" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="347" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">的</text>
+<path d="M347 152L347 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="317" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="347" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">首</text>
+<rect x="392" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="422" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">首</text>
+<path d="M422 152L422 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="392" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="422" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">都</text>
+<rect x="467" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="497" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">都</text>
+<path d="M497 152L497 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="467" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="497" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">是</text>
+<rect x="542" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="572" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">是</text>
+<path d="M572 152L572 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="542" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="572" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">哪</text>
+<rect x="617" y="90" width="60" height="60" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="647" y="129.36" font-size="26" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">哪</text>
+<path d="M647 152L647 226" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="617" y="230" width="60" height="60" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="647" y="269.36" font-size="26" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">里</text>
+<text x="28" y="338" font-size="19" fill="#5f5f65" text-anchor="start" xml:space="preserve">“首”那一格的题目是：看到“｜越南的首”，下一个字是什么？</text>
+</svg>

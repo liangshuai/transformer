@@ -42,6 +42,17 @@ book:
         - chapters/11.md
         - chapters/12.md
         - chapters/13.md
+    - part: "训练它，使用它"
+      chapters:
+        - chapters/14.md
+        - chapters/15.md
+        - chapters/16.md
+    - part: "从小模型到今天的大模型"
+      chapters:
+        - chapters/17.md
+        - chapters/18.md
+        - chapters/19.md
+        - chapters/20.md
 
 crossref:
   fig-prefix: 图

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="620" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">智能体：只有一步是模型做的</text>
+<rect x="190" y="74" width="340" height="54" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="360" y="108.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">任务</text>
+<path d="M360 128L360 160" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="190" y="162" width="340" height="66" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="360" y="189.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">上下文</text>
+<text x="360" y="214.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">任务、工具说明、历次结果</text>
+<path d="M360 228L360 262" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="190" y="264" width="340" height="66" rx="8" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="360" y="291.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">模型写出下一步</text>
+<text x="360" y="316.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">一段文字</text>
+<path d="M360 330L360 366" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="190" y="368" width="340" height="54" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="360" y="402.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">程序解析：是工具请求吗？</text>
+<path d="M530 395L606 395L606 460" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="566" y="386" font-size="18" fill="#5f5f65" text-anchor="middle" xml:space="preserve">不是</text>
+<rect x="530" y="462" width="162" height="58" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="611" y="498.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">最终回答</text>
+<path d="M360 422L360 460" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="374" y="448" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">是</text>
+<rect x="190" y="462" width="300" height="66" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="340" y="489.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">检查权限，执行工具</text>
+<text x="340" y="514.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">普通程序</text>
+<path d="M190 495L70 495L70 195L188 195" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="82" y="344" font-size="18" fill="#b83c0a" text-anchor="start" xml:space="preserve">把结果</text>
+<text x="82" y="368" font-size="18" fill="#b83c0a" text-anchor="start" xml:space="preserve">写回去</text>
+<text x="28" y="584" font-size="19" fill="#5f5f65" text-anchor="start" xml:space="preserve">橙色之外的部分，都是写惯了的那种程序。</text>
+</svg>

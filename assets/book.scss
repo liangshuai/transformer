@@ -773,6 +773,7 @@ body.book-home h1.title {
   font-weight: 700;
   line-height: 1.1;
   text-wrap: wrap;
+  padding-right: max(0px, 100% - 5.05em); // 书名排成“大语言模型／原理”两行，宽屏上也给右边的图让出位置
 }
 // 书名下面一行：版本与作者
 body.book-home #title-block-header { display: flex; flex-flow: row wrap; align-items: baseline; gap: 0 1.5rem; }
@@ -856,8 +857,6 @@ main.content .cover-actions a:not(.anchorjs-link):first-child:hover { background
   @keyframes cover-flow { to { transform: translate(var(--dx), var(--dy)); } }
 }
 @media (min-width: 992px) {
-  // 书名排成两行，给右边的图让出位置
-  body.book-home h1.title { padding-right: calc(100% - 5em); }
   .cover-intro { padding-bottom: clamp(4rem, 8vw, 8rem); }
   // 从文字栏右侧开始，一直用到窗口右边；特别宽的屏幕上不再继续放大
   .cover-art { position: absolute; left: calc(var(--fs) * 25); bottom: 1.5rem; width: calc(50vw + 50% - var(--fs) * 25); max-width: calc(var(--fs) * 54); }

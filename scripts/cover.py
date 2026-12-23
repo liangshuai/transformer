@@ -161,7 +161,7 @@ for i, h in enumerate((0.25, 0.4, 2.3, 0.9, 0.3, 0.2)):
 label("概率", 9.5, 13.2, 0.2)
 
 xs = (-560, 620)
-ys = (-215, 628)
+ys = (-300, 628)
 svg = (
     f'<svg class="cover-art" viewBox="{xs[0]} {ys[0]} {xs[1] - xs[0]} {ys[1] - ys[0]}" xmlns="http://www.w3.org/2000/svg" role="img" '
     'aria-label="语言模型怎样写字：文字切成 token，每个 token 换成一行数字，穿过一层层 Transformer，变成每个候选字的概率；'
