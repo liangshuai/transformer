@@ -29,3 +29,25 @@ def fig_lookup():
     f.arrow((360, 384), (360, 402))
     f.card(150, 404, 420, 50, f"加权求和 = ({out[0]:.2f}, {out[1]:.2f})，几乎全是香蕉", fill=GREEN, size=20)
     f.save("10-lookup")
+
+
+def fig_matrix():
+    from common import load
+    model, tok = load()
+    text = "小明有苹果，小红有香蕉。小明吃了"
+    watch = []
+    model.forward([0] + tok.encode(text), watch)
+    w = watch[1][0, 2][1:, 1:]
+    f = Fig(720, 770, "一组注意力的完整矩阵", "小模型第 2 层第 3 个头，读“小明有苹果，小红有香蕉。小明吃了”")
+    x0, y0, s = 74, 130, 38.5
+    for i, a in enumerate(text):
+        f.mid(x0 - 22, y0 + (i + .5) * s, a, 20, HOT if i == 15 else SOFT, bold=i == 15)
+        f.mid(x0 + (i + .5) * s, y0 - 20, a, 20, HOT if i == 3 else SOFT, bold=i == 3)
+        for j in range(16):
+            if j > i:
+                f.rect(x0 + j * s, y0 + i * s, s - 3, s - 3, "#eceef1", "none", 4)
+            else:
+                f.rect(x0 + j * s, y0 + i * s, s - 3, s - 3, mix("#f05a23", "#ffffff", min(1, float(w[i, j]) * 1.05)), "none", 4)
+    f.mid(x0 + 3.5 * s - 1, y0 + 15.5 * s - 1, f"{w[15, 3]:.0%}".replace("%", ""), 18, "#ffffff", bold=True)
+    f.text(x0 + 9.2 * s, y0 + 3.4 * s, "后面的字，看不到", 20, SOFT)
+    f.save("10-matrix")

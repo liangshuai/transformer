@@ -25,3 +25,30 @@ def fig_fit():
             if bend and second[i] == second[max(0, i - 1):i + 2].max():
                 f.dot(X(xs[i + 1]), Y(guess[i + 1]), 4.5, INK)
     f.save("07-fit")
+
+
+def fig_hill():
+    f = Fig(720, 560, "三条折线，拼出一座小山")
+    relu = lambda v: max(0.0, v)  # noqa: E731
+    lines = [("relu(x)", lambda x: relu(x), "#1c835f"), ("−2 · relu(x − 1)", lambda x: -2 * relu(x - 1), "#3a6ea5"), ("relu(x − 2)", lambda x: relu(x - 2), "#8a8f98")]
+    x0, pw = 60, 620
+    X = lambda v: x0 + (v + 1) / 4 * pw  # noqa: E731
+    Y = lambda v: 216 - v * 46  # noqa: E731
+    f.line((x0, Y(0)), (x0 + pw, Y(0)), stroke="#c5c8ce", width=1.2)
+    xs = [-1 + i * .05 for i in range(81)]
+    for name, fn, color in lines:
+        pts = [(X(x), Y(fn(x))) for x in xs if -3.05 <= fn(x) <= 3.02]
+        f.path("M" + "L".join(f"{a:.1f} {b:.1f}" for a, b in pts), color, 3.2)
+    f.text(X(1.9) - 12, Y(2.2), "relu(x)", 19, "#1c835f", "end", bold=True)
+    f.text(X(1.75) - 10, Y(-2), "−2 · relu(x − 1)", 19, "#3a6ea5", "end", bold=True)
+    f.text(X(2.98), Y(-.45), "relu(x − 2)", 19, "#6c727c", "end", bold=True)
+    Y2 = lambda v: 492 - v * 78  # noqa: E731
+    f.text(28, 404, "加起来", 20, bold=True)
+    f.line((x0, Y2(0)), (x0 + pw, Y2(0)), stroke="#c5c8ce", width=1.2)
+    f.path("M" + "L".join(f"{X(x):.1f} {Y2(n7.hill(x)):.1f}" for x in xs), HOT, 4)
+    for t in (0, 1, 2):
+        f.dot(X(t), Y2(n7.hill(t)), 6, INK)
+        f.line((X(t), Y(0) - 5), (X(t), Y2(n7.hill(t)) - 10), stroke="#c5c8ce", width=1.2, dash="4 5")
+    for t in (-1, 0, 1, 2, 3):
+        f.mid(X(t), 520, t, 17, SOFT)
+    f.save("07-hill")

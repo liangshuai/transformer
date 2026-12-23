@@ -33,3 +33,34 @@ def fig_slope():
     f.text(X(2) - 60, Y(loss(2)) + 31, f"退 0.1 × {s:.1f} = {0.1 * s:.2f}", 18, SOFT, "end")
     f.text(X(path[1]) - 14, Y(loss(path[1])) - 46, f"w = {path[1]:.2f}，坡度 +{d.slope(loss, path[1]):.2f}", 18, SOFT, "end")
     f.save("05-slope")
+
+
+def fig_path():
+    import math
+
+    from draw import BG, mix
+    f = Fig(720, 560, "走过的路", "从 w = 0、b = 0 出发，学习率 0.1，共 200 步")
+    x0, y0, pw, ph = 70, 490, 610, 380
+    lo_w, hi_w, lo_b, hi_b = -0.15, 1.05, -0.15, 1.6
+    X, Y = lambda w: x0 + (w - lo_w) / (hi_w - lo_w) * pw, lambda b: y0 - (b - lo_b) / (hi_b - lo_b) * ph
+    n, m = 48, 30
+    for i in range(n):
+        for j in range(m):
+            w, b = lo_w + (i + .5) * (hi_w - lo_w) / n, lo_b + (j + .5) * (hi_b - lo_b) / m
+            deep = max(0, 1 - math.log10(d.loss(w, b) / 0.0047) / 3)
+            f.rect(x0 + i * pw / n, y0 - (j + 1) * ph / m, pw / n + .6, ph / m + .6, mix("#f0834f", "#ffffff", deep * .95), "none", 0)
+    path = d.descend(0.0, 0.0, 0.1, 200)
+    f.path("M" + "L".join(f"{X(w):.1f} {Y(b):.1f}" for w, b, _ in path), INK, 2.6)
+    for step in (0, 1, 2, 5, 10, 20, 50, 200):
+        w, b, _ = path[step]
+        f.dot(X(w), Y(b), 5.5, INK)
+    for step, dx, dy, anchor in ((0, 10, 24, "start"), (1, 12, 22, "start"), (10, 14, -8, "start"), (50, 14, -6, "start"), (200, -12, -14, "end")):
+        w, b, _ = path[step]
+        f.text(X(w) + dx, Y(b) + dy, f"第 {step} 步", 18, INK, anchor, bold=True)
+    for t in (0, .25, .5, .75, 1):
+        f.mid(X(t), y0 + 20, f"{t:g}", 17, SOFT)
+    for t in (0, .5, 1, 1.5):
+        f.text(x0 - 10, Y(t) + 6, f"{t:g}", 17, SOFT, "end")
+    f.text(x0 + pw, y0 + 48, "w", 19, SOFT, "end")
+    f.text(x0 - 30, y0 - ph - 8, "b", 19, SOFT)
+    f.save("05-path")

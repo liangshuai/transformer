@@ -52,6 +52,10 @@ def report():
     up = one_point(Value(0.5 + nudge), Value(1.0), Value(2.0), 2.1)[2].data
     down = one_point(Value(0.5 - nudge), Value(1.0), Value(2.0), 2.1)[2].data
     print(f"挪一点核对 w 的坡度：{(up - down) / (2 * nudge):+.2f}")
+    a = Value(3.0)
+    twice = a * a + a
+    twice.backward()
+    print(f"a = 3 时，a·a + a = {twice.data}，a 的坡度 {a.grad}；挪一点核对：{((3 + nudge) ** 2 + (3 + nudge) - (3 - nudge) ** 2 - (3 - nudge)) / (2 * nudge):.4f}")
     w, b = Value(0.0), Value(0.0)
     for step in range(501):
         total = Value(0.0)

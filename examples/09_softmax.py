@@ -51,6 +51,11 @@ def report():
     print("分数全部加 10 之后", [round(p, 3) for p in softmax([s + 10 for s in scores])])
     for i, name in enumerate(names):
         print(f"正确答案是“{name}”：概率 {softmax(scores)[i]:.3f}，损失 {cross_entropy(scores, i):.3f}")
+    moved = scores
+    for step in range(3):
+        p = softmax(moved)
+        print(f"正确答案是“肉”，第 {step} 步：分数", " ".join(f"{s:.2f}" for s in moved), f" 概率 {p[1]:.3f}  损失 {-math.log(p[1]):.3f}")
+        moved = [s - (q - (i == 1)) for i, (s, q) in enumerate(zip(moved, p))]
     print("完全瞎猜，153 选 1：损失", f"{math.log(153):.3f}")
     times = FOODS["小猫"].values()
     best = sum(-t / 10 * math.log(t / 10) for t in times)

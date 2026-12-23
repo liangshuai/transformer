@@ -31,6 +31,27 @@ def run(tok, data, exam, optimizer, steps, lr, seed=1):
     return float(loss.data), float(model.forward(exam[0]).cross_entropy(exam[1]).data)
 
 
+def faulty(tok, data, exam, fault, steps=300):
+    """故意弄错一处，看损失会怎样。返回第 1 步、最后一步的训练损失，以及正常考试时的损失。"""
+    model = MiniGPT(len(tok.vocab), **CONFIG)
+    adam, rng, losses = Adam(model.params), np.random.default_rng(1), []
+    triu = np.triu
+    for step in range(1, steps + 1):
+        x, y = data.batch(rng, BATCH)
+        if fault == "忘了错开一位":
+            y = x
+        if fault == "忘了挡住后面":
+            np.triu = lambda a, k=0: np.zeros_like(a)
+        try:
+            loss = model.forward(x).cross_entropy(y)
+        finally:
+            np.triu = triu
+        loss.backward()
+        adam.step(0.3 if fault == "学习率 0.3" else learning_rate(step, steps))
+        losses.append(float(loss.data))
+    return losses[0], losses[-1], float(model.forward(exam[0]).cross_entropy(exam[1]).data)
+
+
 def report():
     tok, data, exam_data = build()
     exam = exam_data.batch(np.random.default_rng(2), 128)
@@ -49,6 +70,10 @@ def report():
     for name, opt, lr in (("普通梯度下降，学习率 0.1", Plain, lambda s: 0.1), ("普通梯度下降，学习率 0.5", Plain, lambda s: 0.5),
                           ("Adam", Adam, lambda s: learning_rate(s, 300))):
         print(f"    {name}  {run(tok, data, exam, opt, 300, lr)[1]:.3f}")
+    print("故意弄错一处，训练 300 步：")
+    for fault in ("忘了错开一位", "忘了挡住后面", "学习率 0.3"):
+        first, last, exam_loss = faulty(tok, data, exam, fault)
+        print(f"    {fault}：训练损失 {first:.2f} → {last:.3f}，正常考试 {exam_loss:.2f}")
     few = Data(make_lines()[600:640], tok, CONFIG["context"])
     for steps in (100, 400):
         own, other = run(tok, few, exam, Adam, steps, lambda s: learning_rate(s, 400))

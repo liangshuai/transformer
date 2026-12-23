@@ -894,6 +894,7 @@ main.content .outline li {
   counter-increment: list-item; // 栅格布局的 li 不会自动计数
 }
 main.content .outline li::before { content: counter(list-item); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+main.content .outline-extra li::before { content: ""; }
 main.content .outline li > * { grid-column: 2; }
 main.content .outline li > br { display: none; }
 main.content .outline li > a { color: var(--ink); font-weight: 600; text-decoration: none; }

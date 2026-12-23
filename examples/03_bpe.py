@@ -4,6 +4,7 @@ from collections import Counter
 from common import main
 
 from mini.corpus import make_lines
+from mini.tokenizer import CharTokenizer
 
 
 def merge(pieces, pair):
@@ -54,6 +55,9 @@ def report():
     print("用小模型的训练文字学 40 条规则，前 12 条：")
     print("   ", "  ".join(a + b for (a, b), _ in rules[:12]))
     print("切分“法国的首都是巴黎。”：", " | ".join(encode("法国的首都是巴黎。", rules)))
+    tok = CharTokenizer.from_text("".join(make_lines()) + "什么")
+    ids = tok.encode("法国的首都是")
+    print("小模型的编号：", " ".join(f"{ch}→{i}" for ch, i in zip("法国的首都是", ids)), "，换回文字：", tok.decode(ids))
     print("“都”的 UTF-8 字节：", " ".join(f"{b:02X}" for b in "都".encode("utf-8")))
 
 

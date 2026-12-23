@@ -67,3 +67,10 @@
 20. [围着模型写程序](chapters/20.md)  
    <small>上下文是它唯一的工作内存；把资料放进上下文；让模型提出调用、由程序执行；智能体的循环；哪些事不该交给它</small>
 :::
+
+### [附]{.part-number} 查阅 {.unnumbered .outline-part}
+
+::: {.outline .outline-extra}
+1. [术语与符号速查](chapters/terms.md)  
+   <small>正文里出现过的术语、数学符号和 Python 写法，以及各自在哪一章讲到</small>
+:::

@@ -51,6 +51,7 @@ def report():
     x = np.array([[3.0, -4.0, 0.0, 5.0]])
     print("归一化之前", x[0], "均方根", round(float(np.sqrt((x ** 2).mean())), 3))
     print("归一化之后", np.round(Tensor(x).rms_norm().data[0], 3), "，全部乘 100 再归一化", np.round(Tensor(x * 100).rms_norm().data[0], 3))
+    print("relu(是小红 + 香蕉 − 1)：", "  ".join(f"{a}{b}→{max(0, a + b - 1)}" for a in (0, 1) for b in (0, 1)))
     d, h = CONFIG["d"], CONFIG["heads"]
     print(f"{d} 个数切成 {h} 个头，每个头 {d // h} 个")
     one_layer = {k[2:]: v.data.size for k, v in model.params.items() if k.startswith("0.")}

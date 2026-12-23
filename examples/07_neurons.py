@@ -34,7 +34,19 @@ def fit(neurons, bend=True, steps=3000, seed=1):
     return guess.data[:, 0], float(loss.data[0, 0])
 
 
+def hill(x):
+    """三个神经元手工拼出的一座小山：0 处开始上坡，1 处折返，2 处回到地面。"""
+    relu = lambda v: max(0.0, v)  # noqa: E731
+    return relu(x) - 2 * relu(x - 1) + relu(x - 2)
+
+
 def report():
+    points = (-1, 0, 0.5, 1, 1.5, 2, 3)
+    print("x              ", "  ".join(f"{x:4}" for x in points))
+    print("relu(x)        ", "  ".join(f"{max(0, x):4}" for x in points))
+    print("−2·relu(x − 1) ", "  ".join(f"{-2 * max(0, x - 1) or 0:4}" for x in points))
+    print("relu(x − 2)    ", "  ".join(f"{max(0, x - 2):4}" for x in points))
+    print("三者相加       ", "  ".join(f"{hill(x):4}" for x in points))
     x = np.array([2.0, 1.0])
     A = np.array([[1.0, 0.5, -1.0], [2.0, -1.0, 0.0]])
     B = np.array([[1.0], [2.0], [0.5]])

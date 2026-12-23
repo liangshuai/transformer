@@ -21,6 +21,8 @@ for n, (name, first, last) in enumerate(book["parts"], 1):
             head = f"{title}[待写]{{.pending}}"
         lines.append(f"{int(cid)}. {head}  \n   <small>{summary}</small>")
     lines.append(":::")
+lines += ["", "### [附]{.part-number} 查阅 {.unnumbered .outline-part}", "", "::: {.outline .outline-extra}",
+          "1. [术语与符号速查](chapters/terms.md)  \n   <small>正文里出现过的术语、数学符号和 Python 写法，以及各自在哪一章讲到</small>", ":::"]
 text = "\n".join(lines).lstrip() + "\n"
 target = root / "_outline.md"
 if "--check" in sys.argv:

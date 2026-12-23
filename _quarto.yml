@@ -53,6 +53,7 @@ book:
         - chapters/18.md
         - chapters/19.md
         - chapters/20.md
+    - chapters/terms.md
 
 crossref:
   fig-prefix: 图

@@ -132,6 +132,7 @@ quarto preview         # 本地预览
 
 - 书用 [Quarto](https://quarto.org/) 构建。章节文件为 `chapters/NN.md`，第一行是 `book.json` 里的标题，不加章号。
 - 新增一章时：写 `chapters/NN.md`；在 `_quarto.yml` 对应的 `part` 下加一行；运行 `python3 scripts/outline.py` 更新 `_outline.md`。
+- `chapters/terms.md` 是全书的术语与符号表，不编号。正文新增加粗的术语时，在这里补一行。
 - 网页的样子由四个文件决定：`assets/book.scss`、`assets/book-dark.scss`、`assets/web/reader.lua`、`assets/web/reader.html`。首页背景图由 `scripts/cover.py` 生成，不手改。
 - 正文只用 Pandoc Markdown 的通用写法，不写 HTML 标签，保证三种输出都正常。
 - 推送到 `main` 后，`.github/workflows/book.yml` 自动检查、构建并部署到 GitHub Pages。工作流失败时看日志修好，不跳过检查。不提交 `_book/`。

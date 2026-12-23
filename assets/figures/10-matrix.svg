@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 770" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="770" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">一组注意力的完整矩阵</text>
+<text x="28" y="73" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">小模型第 2 层第 3 个头，读“小明有苹果，小红有香蕉。小明吃了”</text>
+<text x="52" y="156.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">小</text>
+<text x="93.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">小</text>
+<rect x="74" y="130" width="35.5" height="35.5" rx="4" fill="#f7a587" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="130" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="194.95" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">明</text>
+<text x="131.75" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">明</text>
+<rect x="74" y="168.5" width="35.5" height="35.5" rx="4" fill="#f5906a" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#fac8b5" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="168.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="233.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">有</text>
+<text x="170.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">有</text>
+<rect x="74" y="207" width="35.5" height="35.5" rx="4" fill="#fdeee9" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="207" width="35.5" height="35.5" rx="4" fill="#fef7f5" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="207" width="35.5" height="35.5" rx="4" fill="#fef9f8" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="207" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="271.95" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">苹</text>
+<text x="208.75" y="117.2" font-size="20" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">苹</text>
+<rect x="74" y="245.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#fffdfc" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="245.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="245.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="310.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">果</text>
+<text x="247.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">果</text>
+<rect x="74" y="284" width="35.5" height="35.5" rx="4" fill="#fde8e0" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="284" width="35.5" height="35.5" rx="4" fill="#fbd6c8" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="284" width="35.5" height="35.5" rx="4" fill="#fffaf8" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="284" width="35.5" height="35.5" rx="4" fill="#f69c7b" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="284" width="35.5" height="35.5" rx="4" fill="#fffcfa" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="284" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="348.95" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">，</text>
+<text x="285.75" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">，</text>
+<rect x="74" y="322.5" width="35.5" height="35.5" rx="4" fill="#fffffe" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#fef9f6" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="322.5" width="35.5" height="35.5" rx="4" fill="#fef5f1" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#fdeee9" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="322.5" width="35.5" height="35.5" rx="4" fill="#fffdfd" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#f27547" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="322.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="387.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">小</text>
+<text x="324.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">小</text>
+<rect x="74" y="361" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="361" width="35.5" height="35.5" rx="4" fill="#f8af94" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="361" width="35.5" height="35.5" rx="4" fill="#fffbfa" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="361" width="35.5" height="35.5" rx="4" fill="#fdeae2" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="361" width="35.5" height="35.5" rx="4" fill="#fffefd" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="361" width="35.5" height="35.5" rx="4" fill="#fdede7" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="361" width="35.5" height="35.5" rx="4" fill="#fbd1c1" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="361" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="425.95" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">红</text>
+<text x="362.75" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">红</text>
+<rect x="74" y="399.5" width="35.5" height="35.5" rx="4" fill="#fef7f5" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#fef6f3" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="399.5" width="35.5" height="35.5" rx="4" fill="#f48961" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#fffbf9" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="399.5" width="35.5" height="35.5" rx="4" fill="#fffdfd" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#fef5f1" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="399.5" width="35.5" height="35.5" rx="4" fill="#fef3ef" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#fef5f1" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="399.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="464.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">有</text>
+<text x="401.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">有</text>
+<rect x="74" y="438" width="35.5" height="35.5" rx="4" fill="#fef4f0" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="438" width="35.5" height="35.5" rx="4" fill="#fffdfc" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="438" width="35.5" height="35.5" rx="4" fill="#f9c2ad" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="438" width="35.5" height="35.5" rx="4" fill="#fffffe" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="438" width="35.5" height="35.5" rx="4" fill="#fef3ef" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="438" width="35.5" height="35.5" rx="4" fill="#fef8f6" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="438" width="35.5" height="35.5" rx="4" fill="#fef0eb" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="438" width="35.5" height="35.5" rx="4" fill="#fffcfc" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="438" width="35.5" height="35.5" rx="4" fill="#fac5b1" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="438" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="438" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="438" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="438" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="438" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="438" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="438" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="502.95" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">香</text>
+<text x="439.75" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">香</text>
+<rect x="74" y="476.5" width="35.5" height="35.5" rx="4" fill="#f7aa8d" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="476.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="476.5" width="35.5" height="35.5" rx="4" fill="#fffdfd" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="476.5" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="476.5" width="35.5" height="35.5" rx="4" fill="#fffefd" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#f8b79f" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="476.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="476.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="476.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="476.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="541.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">蕉</text>
+<text x="478.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">蕉</text>
+<rect x="74" y="515" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="515" width="35.5" height="35.5" rx="4" fill="#fbd8cb" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="515" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="515" width="35.5" height="35.5" rx="4" fill="#fac7b4" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="515" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="515" width="35.5" height="35.5" rx="4" fill="#fdebe4" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="515" width="35.5" height="35.5" rx="4" fill="#fffefd" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="515" width="35.5" height="35.5" rx="4" fill="#fde8e0" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="515" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="515" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="515" width="35.5" height="35.5" rx="4" fill="#fcded3" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="515" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="515" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="515" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="515" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="515" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="579.95" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">。</text>
+<text x="516.75" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">。</text>
+<rect x="74" y="553.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#fef5f1" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="553.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#fef2ed" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="553.5" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#f3784b" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="553.5" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#fef7f4" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="553.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="553.5" width="35.5" height="35.5" rx="4" fill="#fffcfb" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#fffdfd" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="553.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="553.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="553.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="618.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">小</text>
+<text x="555.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">小</text>
+<rect x="74" y="592" width="35.5" height="35.5" rx="4" fill="#fef1ec" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="592" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="592" width="35.5" height="35.5" rx="4" fill="#fef1ed" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="592" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="592" width="35.5" height="35.5" rx="4" fill="#fef9f7" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="592" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="592" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="592" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="592" width="35.5" height="35.5" rx="4" fill="#fffdfd" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="592" width="35.5" height="35.5" rx="4" fill="#fbcfc0" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="592" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="592" width="35.5" height="35.5" rx="4" fill="#fffdfd" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="592" width="35.5" height="35.5" rx="4" fill="#f7ac90" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="592" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="592" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="592" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="656.95" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">明</text>
+<text x="593.75" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">明</text>
+<rect x="74" y="630.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#fffbfa" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="630.5" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#fcd9cc" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="630.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#f48157" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="630.5" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#fffdfc" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="630.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="630.5" width="35.5" height="35.5" rx="4" fill="#fffffe" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#fffffe" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="630.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="630.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="630.5" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="695.45" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">吃</text>
+<text x="632.25" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">吃</text>
+<rect x="74" y="669" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="669" width="35.5" height="35.5" rx="4" fill="#fffdfc" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="669" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="669" width="35.5" height="35.5" rx="4" fill="#f48760" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="669" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="669" width="35.5" height="35.5" rx="4" fill="#fdeee8" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="669" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="669" width="35.5" height="35.5" rx="4" fill="#fffdfd" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="669" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="669" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="669" width="35.5" height="35.5" rx="4" fill="#fffffe" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="669" width="35.5" height="35.5" rx="4" fill="#fffcfa" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="669" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="669" width="35.5" height="35.5" rx="4" fill="#fdece5" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="669" width="35.5" height="35.5" rx="4" fill="#fef7f5" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="669" width="35.5" height="35.5" rx="4" fill="#eceef1" stroke="none" stroke-width="1.5"/>
+<text x="52" y="733.95" font-size="20" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">了</text>
+<text x="670.75" y="117.2" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">了</text>
+<rect x="74" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="112.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#fffdfc" stroke="none" stroke-width="1.5"/>
+<rect x="151" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="189.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#f16836" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="266.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#fef9f7" stroke="none" stroke-width="1.5"/>
+<rect x="305" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="343.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#fffefe" stroke="none" stroke-width="1.5"/>
+<rect x="382" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="420.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="459" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="536" y="707.5" width="35.5" height="35.5" rx="4" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="574.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#fffdfc" stroke="none" stroke-width="1.5"/>
+<rect x="613" y="707.5" width="35.5" height="35.5" rx="4" fill="#fffefd" stroke="none" stroke-width="1.5"/>
+<rect x="651.5" y="707.5" width="35.5" height="35.5" rx="4" fill="#fef5f2" stroke="none" stroke-width="1.5"/>
+<text x="207.75" y="732.23" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700" xml:space="preserve">87</text>
+<text x="428.2" y="260.9" font-size="20" fill="#5f5f65" text-anchor="start" xml:space="preserve">后面的字，看不到</text>
+</svg>
