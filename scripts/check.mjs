@@ -1,11 +1,10 @@
 // 书稿检查：目录与构建配置一致、章节标题、插图、交互工具、交叉引用、链接、用词，
-// 并核对正文里的代码摘录与仓库里的文件一致、正文里的运行结果与脚本的实际输出一致。
+// 并核对正文里的代码摘录与仓库里的文件一致、正文里的运行结果与 examples/outputs/ 里的记录一致。
 // 带 --output 时，改为检查 quarto render 的产物：网页、PDF（含中文字体）和 EPUB。
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {createHash} from 'node:crypto';
 
 const book = JSON.parse(fs.readFileSync('book.json', 'utf8'));
 const ids = book.chapters.map(ch => ch[0]);
@@ -53,19 +52,8 @@ function mustContain(block, source, where) {
     at = loose + 1;
   }
 }
-// 脚本、mini/ 和权重都没变时，直接用 .cache/ 里上一次的输出（云端每次都从头跑）。
-const inputs = ['mini', 'mini/weights', 'examples'].flatMap(dir => fs.readdirSync(dir).filter(f => /\.(py|json)$/.test(f)).map(f => path.join(dir, f)));
-const stamp = name => createHash('sha256').update(name + inputs.filter(f => !/^examples\/\d/.test(f) || f.includes(name) || fs.readFileSync(path.join('examples', name + '.py'), 'utf8').includes(path.basename(f, '.py')))
-  .map(f => f + fs.readFileSync(f, 'utf8')).join('')).digest('hex').slice(0, 16);
-function outputOf(name) {
-  const cached = path.join('.cache', name + '-' + stamp(name) + '.txt');
-  if (!fs.existsSync(cached)) {
-    const text = execFileSync('python3', [path.join('examples', name + '.py')], {encoding: 'utf8', maxBuffer: 1 << 26});
-    fs.mkdirSync('.cache', {recursive: true});
-    fs.writeFileSync(cached, text);
-  }
-  return fs.readFileSync(cached, 'utf8');
-}
+// 运行结果引自 examples/outputs/ 里保存的记录；记录由 scripts/record.py 生成，云端会重跑脚本核对。
+const outputOf = name => fs.readFileSync(path.join('examples/outputs', name + '.txt'), 'utf8');
 
 // 规范第六节列出的填充语和交代写作安排的句子。
 const BANNED = ['让我们', '值得注意的是', '需要指出的是', '总而言之', '综上所述', '不难发现', '显而易见', '众所周知',
@@ -122,7 +110,7 @@ for (const id of written) {
 }
 if (!rendering) {
   console.log(written.length + ' chapters OK: ' + figureCount + ' figures, ' + labs + ' labs, ' +
-    excerpts + ' code excerpts and ' + results + ' program outputs match the repository');
+    excerpts + ' code excerpts and ' + results + ' program outputs match their records');
 } else {
   const out = '_book';
   assert.ok(fs.existsSync(path.join(out, 'index.html')), 'run quarto render first');

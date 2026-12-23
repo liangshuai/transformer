@@ -20,7 +20,8 @@ python3 -m mini.finetune           # 教它问答
 书用 [Quarto](https://quarto.org/) 构建，一份 Markdown 同时输出网页、PDF 和 EPUB。工具链与[《SGLang 源码解析》](https://github.com/liangshuai/sglang)相同。
 
 ```sh
-npm run check                      # 书稿检查：重跑脚本，逐行核对正文里的代码和输出
+npm run check                      # 书稿检查：逐行核对正文里的代码摘录和运行结果
+npm run check:rerun                # 重跑全部脚本，与保存的运行记录比对
 pip install quarto-cli==1.11.10    # 版本与 .github/workflows/book.yml 一致
 quarto preview                     # 本地预览网页
 quarto render && npm run check:output

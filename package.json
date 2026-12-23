@@ -4,6 +4,8 @@
   "type": "module",
   "scripts": {
     "check": "node scripts/check.mjs && python3 scripts/outline.py --check && python3 scripts/selftest.py && node scripts/labs.test.mjs",
+    "check:rerun": "python3 scripts/record.py --check",
+    "record": "python3 scripts/record.py",
     "figures": "python3 scripts/figures.py",
     "build": "quarto render",
     "check:output": "node scripts/check.mjs --output"

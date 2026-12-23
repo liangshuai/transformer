@@ -6,7 +6,7 @@
 
 ## 〇、事实来源
 
-1. **每个运行结果都来自可以重跑的脚本。** 正文里的概率、形状、参数量、生成的句子，一律由 `examples/` 或 `mini/` 里的脚本算出，用 `run="……"` 标在代码块上，`npm run check` 会重跑脚本逐行核对。不手写“大概会是这样”的输出。
+1. **每个运行结果都来自可以重跑的脚本。** 正文里的概率、形状、参数量、生成的句子，一律由 `examples/` 或 `mini/` 里的脚本算出，用 `run="……"` 标在代码块上。脚本的完整输出保存在 `examples/outputs/`，`npm run check` 逐行核对正文与记录，云端另外重跑全部脚本，与记录比对（`npm run check:rerun`）。不手写“大概会是这样”的输出。
 2. **代码摘录与仓库一致。** 用 `file="……"` 标出文件，检查脚本逐行核对。删去的部分用 `# ……` 标出。
 3. **外部事实只用一手来源并附链接**：论文、官方博客、模型仓库里的配置文件和模型卡。不引用二手报道。
 4. **核实不了就删**，不改写成“可能”“通常”来保留。
@@ -62,7 +62,7 @@
 ```
 
 ```{.text run="02_ngram"}
-python3 examples/02_ngram.py 的输出中的连续或不连续的若干行，顺序不变
+examples/outputs/02_ngram.txt 中连续或不连续的若干行，顺序不变
 ```
 ````
 
@@ -118,6 +118,7 @@ python3 examples/02_ngram.py 的输出中的连续或不连续的若干行，顺
 ## 八、配套脚本
 
 - `examples/NN_名字.py` 与章号对应，提供 `--self-test`，全部纳入 `npm run check`。
+- 改了脚本、`mini/` 或权重之后，运行 `npm run record`（或 `python3 scripts/record.py 12` 只更新第 12 章），再按新的记录修订正文。不手改 `examples/outputs/`。
 - `mini/` 是小模型的全部代码：`corpus.py` 训练文字，`tokenizer.py` 分词，`autograd.py` 自动求导，`model.py` 模型，`train.py` 训练，`finetune.py` 微调。优先保证好读，其次才是快。
 - `mini/weights/` 是训练好的权重和训练记录，由 `python3 -m mini.train` 和 `python3 -m mini.finetune` 生成，随仓库提交。
 
@@ -125,6 +126,7 @@ python3 examples/02_ngram.py 的输出中的连续或不连续的若干行，顺
 
 ```sh
 npm run check          # 目录、插图、工具、链接、用词、摘录、运行结果、自检。需要 Node.js 20+、Python 3、NumPy
+npm run check:rerun    # 重跑全部脚本，与 examples/outputs/ 比对，约三分钟
 quarto render          # 网页、PDF、EPUB 输出到 _book/
 npm run check:output   # 检查产物
 quarto preview         # 本地预览

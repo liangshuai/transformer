@@ -44,6 +44,9 @@ jobs:
       - name: Check manuscript
         run: npm run check
 
+      - name: Rerun every example and compare with the recorded output
+        run: npm run check:rerun
+
       - name: Render HTML, PDF and EPUB
         run: quarto render
 

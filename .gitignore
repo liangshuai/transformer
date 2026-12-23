@@ -8,4 +8,3 @@ _book/
 !assets/*.tex
 
 **/*.quarto_ipynb
-.cache/
