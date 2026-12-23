@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="640" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">一层 Transformer</text>
+<rect x="60" y="70" width="220" height="54" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="170" y="104.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">7 行 × 64 列</text>
+<path d="M170 124L170 268" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M170 304L170 494" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M170 530L170 566" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M170 156L378 156" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="380" y="130" width="300" height="46" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="530" y="159.84" font-size="19" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">归一化</text>
+<path d="M530 176L530 194" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="380" y="196" width="300" height="66" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="530" y="223.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">注意力，4 个头</text>
+<text x="530" y="248.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">在字与字之间搬运信息</text>
+<path d="M530 262L530 286L192 286" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M210 286L190 286" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="170" cy="286" r="18" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="170" y="294" font-size="25" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">+</text>
+<text x="202" y="314" font-size="17" fill="#b83c0a" text-anchor="start" xml:space="preserve">加回主干</text>
+<path d="M170 382L378 382" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="380" y="356" width="300" height="46" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="530" y="385.84" font-size="19" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">归一化</text>
+<path d="M530 402L530 420" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="380" y="422" width="300" height="66" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="530" y="449.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">前馈网络，256 个神经元</text>
+<text x="530" y="474.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">对每个字单独加工</text>
+<path d="M530 488L530 512L192 512" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M210 512L190 512" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="170" cy="512" r="18" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="170" y="520" font-size="25" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">+</text>
+<text x="202" y="540" font-size="17" fill="#b83c0a" text-anchor="start" xml:space="preserve">加回主干</text>
+<text x="154" y="224" font-size="18" fill="#5f5f65" text-anchor="end" xml:space="preserve">主</text>
+<text x="154" y="248" font-size="18" fill="#5f5f65" text-anchor="end" xml:space="preserve">干</text>
+<rect x="60" y="568" width="220" height="54" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="170" y="602.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">7 行 × 64 列</text>
+<text x="300" y="602" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">形状不变，可以接着叠下一层</text>
+</svg>

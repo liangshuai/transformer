@@ -2,18 +2,20 @@
 
 用法：
     python3 -m mini.train              # 训练，约两分钟，写出 mini/weights/ 下的文件
+    python3 -m mini.train --one-layer  # 只用一层，训练记录写到 history-one-layer.json，第 12 章拿来对照
     python3 -m mini.train --self-test  # 只核对梯度和前几十步，约十秒
 """
 import argparse
 import json
 import pathlib
+import random
 import time
 from collections import Counter
 
 import numpy as np
 
 from .autograd import Tensor
-from .corpus import make_lines
+from .corpus import fruit_line, make_lines
 from .model import CONFIG, MiniGPT
 from .tokenizer import CharTokenizer
 
@@ -75,6 +77,19 @@ def generate(model, tok, prompt, limit=16):
     return tok.decode(ids[start:])
 
 
+def fruit_score(model, tok, n=200):
+    """“……小红吃了”之后，第一个字答对的比例。答案只能从上文里找。"""
+    rng = random.Random(5)
+    lines = [fruit_line(rng) for _ in range(n)]
+    right = 0
+    for size in {line.index("吃了") for line in lines}:          # 长度相同的放在一起算
+        group = [line for line in lines if line.index("吃了") == size]
+        ids = np.array([[0] + tok.encode(line[:size + 2]) for line in group])
+        best = model.forward(ids).data[:, -1].argmax(axis=1)
+        right += sum(tok.vocab[b] == line[size + 2] for b, line in zip(best, group))
+    return right / n
+
+
 def build():
     lines = make_lines()
     tok = CharTokenizer.from_text("".join(lines) + "什么")
@@ -83,12 +98,12 @@ def build():
     return tok, Data(lines[held:], tok, context), Data(lines[:held], tok, context)
 
 
-def train(steps=STEPS, log=print):
+def train(steps=STEPS, log=print, **config):
     tok, train_data, exam_data = build()
-    model = MiniGPT(len(tok.vocab), **CONFIG)
+    model = MiniGPT(len(tok.vocab), **{**CONFIG, **config})
     adam, rng = Adam(model.params), np.random.default_rng(1)
     exam = exam_data.batch(np.random.default_rng(2), 128)
-    curve, snapshots, began = [], [], time.time()
+    curve, snapshots, fruit, began = [], [], [], time.time()
 
     def snapshot(step):
         exam_loss = float(model.forward(exam[0]).cross_entropy(exam[1]).data)
@@ -107,9 +122,11 @@ def train(steps=STEPS, log=print):
         adam.step(learning_rate(step, steps))        # 4. 每个参数沿下坡方向挪一小步
         if step <= 20 or step % 10 == 0:
             curve.append([step, round(float(loss.data), 4)])
+        if step % 50 == 0:
+            fruit.append([step, fruit_score(model, tok)])
         if step in SNAPSHOTS:
             snapshot(step)
-    return model, tok, curve, snapshots
+    return model, tok, {"curve": curve, "fruit": fruit, "snapshots": snapshots}
 
 
 def self_test():
@@ -147,14 +164,20 @@ def self_test():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--self-test", action="store_true")
-    if parser.parse_args().self_test:
+    parser.add_argument("--one-layer", action="store_true")
+    args = parser.parse_args()
+    if args.self_test:
         self_test()
+    elif args.one_layer:
+        history = train(layers=1)[2]
+        with open(WEIGHTS / "history-one-layer.json", "w", encoding="utf-8") as f:
+            json.dump({k: history[k] for k in ("fruit", "curve")}, f, separators=(",", ":"))
     else:
-        model, tok, curve, snapshots = train()
+        model, tok, history = train()
         WEIGHTS.mkdir(exist_ok=True)
         model.save(WEIGHTS / "pretrained.json", tok.vocab)
         with open(WEIGHTS / "history.json", "w", encoding="utf-8") as f:
-            json.dump({"curve": curve, "snapshots": snapshots}, f, ensure_ascii=False, separators=(",", ":"))
+            json.dump(history, f, ensure_ascii=False, separators=(",", ":"))
         lines = make_lines()                        # 去重后的训练文字，第 2 章的网页工具用它现场计数
         with open(WEIGHTS / "corpus.json", "w", encoding="utf-8") as f:
             json.dump(Counter(lines[len(lines) // 20:]), f, ensure_ascii=False, separators=(",", ":"))

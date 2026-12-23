@@ -32,6 +32,16 @@ book:
         - chapters/05.md
         - chapters/06.md
         - chapters/07.md
+    - part: "用数字表示意思"
+      chapters:
+        - chapters/08.md
+        - chapters/09.md
+    - part: "搭出 Transformer"
+      chapters:
+        - chapters/10.md
+        - chapters/11.md
+        - chapters/12.md
+        - chapters/13.md
 
 crossref:
   fig-prefix: 图

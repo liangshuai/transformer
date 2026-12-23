@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 740" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="740" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">“法国的首都是”走过小模型</text>
+<rect x="28" y="76" width="290" height="52" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="173" y="108.84" font-size="19" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">0  84  40  96  141  129  70</text>
+<text x="330" y="109" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">七个编号</text>
+<text x="692" y="150" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">如果到此为止，最看好的两个字</text>
+<path d="M173 128L173 162" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="28" y="164" width="290" height="58" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="173" y="200.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">查表，加上位置</text>
+<text x="392" y="186" font-size="20" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">是</text>
+<rect x="412" y="171" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="171" width="209.996" height="18" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="632" y="186" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">100%</text>
+<text x="392" y="213" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">也</text>
+<rect x="412" y="198" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="198" width="2" height="18" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="632" y="213" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">0%</text>
+<path d="M173 224L173 256" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="28" y="258" width="290" height="58" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="173" y="294.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">第 1 层　注意力</text>
+<text x="392" y="280" font-size="20" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">是</text>
+<rect x="412" y="265" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="265" width="106.286" height="18" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="632" y="280" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">51%</text>
+<text x="392" y="307" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">威</text>
+<rect x="412" y="292" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="292" width="36.3721" height="18" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="632" y="307" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">17%</text>
+<path d="M173 318L173 350" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="28" y="352" width="290" height="58" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="173" y="388.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">第 1 层　前馈网络</text>
+<text x="392" y="374" font-size="20" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">巴</text>
+<rect x="412" y="359" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="359" width="193.57" height="18" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="632" y="374" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">92%</text>
+<text x="392" y="401" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">哪</text>
+<rect x="412" y="386" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="386" width="4.94456" height="18" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="632" y="401" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">2%</text>
+<path d="M173 412L173 444" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="28" y="446" width="290" height="58" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="173" y="482.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">第 2 层　注意力</text>
+<text x="392" y="468" font-size="20" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">巴</text>
+<rect x="412" y="453" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="453" width="191.161" height="18" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="632" y="468" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">91%</text>
+<text x="392" y="495" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">哪</text>
+<rect x="412" y="480" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="480" width="10.9441" height="18" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="632" y="495" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">5%</text>
+<path d="M173 506L173 538" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="28" y="540" width="290" height="58" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="173" y="576.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">第 2 层　前馈网络</text>
+<text x="392" y="562" font-size="20" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">巴</text>
+<rect x="412" y="547" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="547" width="152.558" height="18" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="632" y="562" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">73%</text>
+<text x="392" y="589" font-size="20" fill="#5f5f65" text-anchor="middle" xml:space="preserve">哪</text>
+<rect x="412" y="574" width="210" height="18" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="412" y="574" width="56.4642" height="18" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="632" y="589" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">27%</text>
+<path d="M173 598L173 640" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="28" y="642" width="664" height="66" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="360" y="669.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">归一化，与 153 个字的向量做点积，softmax</text>
+<text x="360" y="694.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">下一个字：巴 73%，哪 27%</text>
+</svg>

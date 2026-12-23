@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="440" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">一起转动，夹角不变，点积就不变</text>
+<circle cx="190" cy="232" r="128" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="190" y="88" font-size="19" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">查询在第 3 位，键在第 1 位</text>
+<path d="M190 232L144.346 121.828" fill="none" stroke="#b83c0a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="134.392" y="109.831" font-size="18" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">查询</text>
+<path d="M190 232L198.45 136.224" fill="none" stroke="#1d1d1f" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="200.735" y="122.781" font-size="18" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">键</text>
+<path d="M193.2 196.1L192.3 196.1L191.4 196.0L190.6 196.0L189.7 196.0L188.8 196.0L188.0 196.1L187.1 196.1L186.3 196.2L185.4 196.3L184.5 196.4L183.7 196.6L182.8 196.7L182.0 196.9L181.1 197.1L180.3 197.3L179.5 197.6L178.7 197.8L177.8 198.1L177.0 198.4L176.2 198.7" fill="none" stroke="#1c835f" stroke-width="3" stroke-linejoin="round"/>
+<text x="190" y="399.56" font-size="21" fill="#1c835f" text-anchor="middle" font-weight="700" xml:space="preserve">相距 2，点积 3.574</text>
+<circle cx="530" cy="232" r="128" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="530" y="88" font-size="19" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">查询在第 7 位，键在第 5 位</text>
+<path d="M530 232L448.82 319.361" fill="none" stroke="#b83c0a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="431.121" y="340.492" font-size="18" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">查询</text>
+<path d="M530 232L439.395 264.173" fill="none" stroke="#1d1d1f" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="414.893" y="277.345" font-size="18" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">键</text>
+<path d="M496.1 244.0L496.4 244.9L496.7 245.7L497.0 246.5L497.4 247.2L497.8 248.0L498.2 248.8L498.6 249.6L499.0 250.3L499.5 251.0L499.9 251.8L500.4 252.5L500.9 253.2L501.4 253.9L502.0 254.6L502.5 255.2L503.1 255.9L503.7 256.5L504.3 257.2L504.9 257.8L505.5 258.4" fill="none" stroke="#1c835f" stroke-width="3" stroke-linejoin="round"/>
+<text x="530" y="399.56" font-size="21" fill="#1c835f" text-anchor="middle" font-weight="700" xml:space="preserve">相距 2，点积 3.574</text>
+</svg>

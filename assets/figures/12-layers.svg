@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="440" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">“……小红吃了”之后，答对的比例</text>
+<path d="M78 372L678 372" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="68" y="378" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">0%</text>
+<path d="M78 302L678 302" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="68" y="308" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">25%</text>
+<path d="M78 232L678 232" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="68" y="238" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">50%</text>
+<path d="M78 162L678 162" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="68" y="168" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">75%</text>
+<path d="M78 92L678 92" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="68" y="98" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">100%</text>
+<text x="78" y="398.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">0</text>
+<text x="278" y="398.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">1000</text>
+<text x="478" y="398.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">2000</text>
+<text x="678" y="398.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">3000</text>
+<text x="678" y="422" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">训练步数</text>
+<path d="M88.0 318.8L98.0 321.6L108.0 248.8L118.0 230.6L128.0 229.2L138.0 222.2L148.0 223.6L158.0 232.0L168.0 236.2L178.0 227.8L188.0 223.6L198.0 226.4L208.0 222.2L218.0 229.2L228.0 232.0L238.0 232.0L248.0 227.8L258.0 223.6L268.0 232.0L278.0 232.0L288.0 202.6L298.0 222.2L308.0 234.8L318.0 222.2L328.0 216.6L338.0 225.0L348.0 194.2L358.0 209.6L368.0 216.6L378.0 219.4L388.0 208.2L398.0 209.6L408.0 230.6L418.0 220.8L428.0 213.8L438.0 230.6L448.0 219.4L458.0 220.8L468.0 222.2L478.0 219.4L488.0 205.4L498.0 212.4L508.0 215.2L518.0 204.0L528.0 209.6L538.0 219.4L548.0 202.6L558.0 205.4L568.0 212.4L578.0 201.2L588.0 220.8L598.0 219.4L608.0 208.2L618.0 211.0L628.0 205.4L638.0 199.8L648.0 198.4L658.0 206.8L668.0 208.2L678.0 211.0" fill="none" stroke="#7d8894" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="608" y="251.6" font-size="21" fill="#5f5f65" text-anchor="middle" font-weight="700" xml:space="preserve">一层</text>
+<path d="M88.0 318.8L98.0 321.6L108.0 292.2L118.0 239.0L128.0 281.0L138.0 219.4L148.0 218.0L158.0 232.0L168.0 232.0L178.0 237.6L188.0 226.4L198.0 230.6L208.0 229.2L218.0 223.6L228.0 223.6L238.0 229.2L248.0 222.2L258.0 232.0L268.0 236.2L278.0 219.4L288.0 216.6L298.0 234.8L308.0 232.0L318.0 222.2L328.0 229.2L338.0 233.4L348.0 213.8L358.0 218.0L368.0 216.6L378.0 216.6L388.0 212.4L398.0 198.4L408.0 220.8L418.0 216.6L428.0 201.2L438.0 205.4L448.0 201.2L458.0 191.4L468.0 177.4L478.0 160.6L488.0 152.2L498.0 143.8L508.0 113.0L518.0 114.4L528.0 107.4L538.0 106.0L548.0 103.2L558.0 103.2L568.0 99.0L578.0 99.0L588.0 99.0L598.0 97.6L608.0 96.2L618.0 94.8L628.0 93.4L638.0 93.4L648.0 96.2L658.0 93.4L668.0 93.4L678.0 93.4" fill="none" stroke="#f05a23" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="480" y="120" font-size="21" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">两层</text>
+<text x="338" y="271.2" font-size="18" fill="#5f5f65" text-anchor="middle" xml:space="preserve">在两个水果之间猜</text>
+</svg>

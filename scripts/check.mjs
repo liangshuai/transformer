@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
 
 const book = JSON.parse(fs.readFileSync('book.json', 'utf8'));
 const ids = book.chapters.map(ch => ch[0]);
@@ -52,13 +53,18 @@ function mustContain(block, source, where) {
     at = loose + 1;
   }
 }
-const outputs = new Map();
+// 脚本、mini/ 和权重都没变时，直接用 .cache/ 里上一次的输出（云端每次都从头跑）。
+const inputs = ['mini', 'mini/weights', 'examples'].flatMap(dir => fs.readdirSync(dir).filter(f => /\.(py|json)$/.test(f)).map(f => path.join(dir, f)));
+const stamp = name => createHash('sha256').update(name + inputs.filter(f => !/^examples\/\d/.test(f) || f.includes(name) || fs.readFileSync(path.join('examples', name + '.py'), 'utf8').includes(path.basename(f, '.py')))
+  .map(f => f + fs.readFileSync(f, 'utf8')).join('')).digest('hex').slice(0, 16);
 function outputOf(name) {
-  if (!outputs.has(name)) {
-    const cmd = name.startsWith('mini.') ? ['-m', name] : [path.join('examples', name + '.py')];
-    outputs.set(name, execFileSync('python3', cmd, {encoding: 'utf8', maxBuffer: 1 << 26}));
+  const cached = path.join('.cache', name + '-' + stamp(name) + '.txt');
+  if (!fs.existsSync(cached)) {
+    const text = execFileSync('python3', [path.join('examples', name + '.py')], {encoding: 'utf8', maxBuffer: 1 << 26});
+    fs.mkdirSync('.cache', {recursive: true});
+    fs.writeFileSync(cached, text);
   }
-  return outputs.get(name);
+  return fs.readFileSync(cached, 'utf8');
 }
 
 // 规范第六节列出的填充语和交代写作安排的句子。

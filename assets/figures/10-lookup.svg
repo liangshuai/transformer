@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="470" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">软的字典：按相似程度混合取值</text>
+<rect x="28" y="76" width="150" height="58" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="103" y="112.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">查询 (0, 4)</text>
+<text x="103" y="172" font-size="18" fill="#5f5f65" text-anchor="middle" font-weight="700" xml:space="preserve">键</text>
+<text x="262" y="172" font-size="18" fill="#5f5f65" text-anchor="middle" font-weight="700" xml:space="preserve">点积</text>
+<text x="408" y="172" font-size="18" fill="#5f5f65" text-anchor="middle" font-weight="700" xml:space="preserve">softmax 权重</text>
+<text x="612" y="172" font-size="18" fill="#5f5f65" text-anchor="middle" font-weight="700" xml:space="preserve">值</text>
+<rect x="28" y="186" width="150" height="50" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="103" y="217.48" font-size="18" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">小明 (1, 0)</text>
+<path d="M178 211L224 211" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="262" y="218.92" font-size="22" fill="#5f5f65" text-anchor="middle" xml:space="preserve">0</text>
+<path d="M296 211L330 211" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="338" y="198" width="140" height="26" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="338" y="198" width="3" height="26" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="488" y="218" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.018</text>
+<rect x="552" y="186" width="140" height="50" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="622" y="217.84" font-size="19" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">(10, 0)</text>
+<rect x="28" y="248" width="150" height="50" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="103" y="279.48" font-size="18" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">小红 (0, 1)</text>
+<path d="M178 273L224 273" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="262" y="280.92" font-size="22" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">4</text>
+<path d="M296 273L330 273" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="338" y="260" width="140" height="26" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="338" y="260" width="135.053" height="26" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="488" y="280" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.965</text>
+<rect x="552" y="248" width="140" height="50" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="622" y="279.84" font-size="19" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">(0, 10)</text>
+<rect x="28" y="310" width="150" height="50" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="103" y="341.48" font-size="18" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">小刚 (−1, 0)</text>
+<path d="M178 335L224 335" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="262" y="342.92" font-size="22" fill="#5f5f65" text-anchor="middle" xml:space="preserve">0</text>
+<path d="M296 335L330 335" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="338" y="322" width="140" height="26" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="338" y="322" width="3" height="26" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="488" y="342" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.018</text>
+<rect x="552" y="310" width="140" height="50" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="622" y="341.84" font-size="19" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">(5, 5)</text>
+<path d="M622 366L622 384L360 384" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M408 366L408 384" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M360 384L360 402" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="150" y="404" width="420" height="50" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="360" y="436.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">加权求和 = (0.27, 9.73)，几乎全是香蕉</text>
+</svg>

@@ -25,22 +25,22 @@
 ### [第 3 部]{.part-number} 用数字表示意思 {.unnumbered .outline-part}
 
 ::: {.outline}
-8. 一个字是一排数字[待写]{.pending}  
+8. [一个字是一排数字](chapters/08.md)  
    <small>编号的大小没有意义；给每个字一行可以调整的数字；点积怎样衡量方向是否一致；训练之后哪些字靠在了一起</small>
-9. 从分数到概率[待写]{.pending}  
+9. [从分数到概率](chapters/09.md)  
    <small>softmax 把任意分数变成概率；对数与交叉熵；把第 2 章的统计表重新“训练”出来</small>
 :::
 
 ### [第 4 部]{.part-number} 搭出 Transformer {.unnumbered .outline-part}
 
 ::: {.outline}
-10. 注意力：回头看前面的字[待写]{.pending}  
+10. [注意力：回头看前面的字](chapters/10.md)  
    <small>从精确匹配的字典到按相似程度取值；查询、键、值；用手算完一次注意力；不能偷看后面的字</small>
-11. 位置：让模型知道先后[待写]{.pending}  
+11. [位置：让模型知道先后](chapters/11.md)  
    <small>打乱顺序，注意力的结果不变；给每个位置一行数字；旋转位置编码只看相对距离</small>
-12. 一层里的其他零件[待写]{.pending}  
+12. [一层里的其他零件](chapters/12.md)  
    <small>多个头各看各的；前馈网络逐字加工；残差连接保留原文；归一化控制数值大小</small>
-13. 从编号到概率：走完整条路[待写]{.pending}  
+13. [从编号到概率：走完整条路](chapters/13.md)  
    <small>把零件拼成完整的模型；跟着一句话记下每一步的形状；逐项数清 110976 个参数</small>
 :::
 
