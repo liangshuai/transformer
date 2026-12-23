@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="640" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">函数只管打分，循环负责写字</text>
+<rect x="190" y="78" width="340" height="58" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="360" y="115.28" font-size="23" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">法国的首都是</text>
+<text x="28" y="113" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">输入的文字</text>
+<path d="M360 136L360 176" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="110" y="178" width="500" height="150" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="130" y="208" font-size="19" fill="#1d1d1f" text-anchor="start" font-weight="700" font-family="ui-monospace,Menlo,'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace" xml:space="preserve">next_probs</text>
+<text x="590" y="208" font-size="18" fill="#5f5f65" text-anchor="end" xml:space="preserve">函数</text>
+<rect x="130" y="224" width="220" height="84" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="240" y="260.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">代码</text>
+<text x="240" y="285.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">几百行，写好就不变</text>
+<rect x="370" y="224" width="220" height="84" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="480" y="260.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">参数</text>
+<text x="480" y="285.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">110976 个数字</text>
+<path d="M360 328L360 368" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="110" y="370" width="500" height="168" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="28" y="400" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">输出的表</text>
+<text x="172" y="406.06" font-size="21" fill="#1d1d1f" text-anchor="end" xml:space="preserve">巴</text>
+<rect x="184" y="387.4" width="310" height="22.2" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="387.4" width="310" height="22.2" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="506" y="405.43" font-size="19.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">72.6%</text>
+<text x="172" y="443.06" font-size="21" fill="#1d1d1f" text-anchor="end" xml:space="preserve">哪</text>
+<rect x="184" y="424.4" width="310" height="22.2" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="424.4" width="114.736" height="22.2" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="506" y="442.43" font-size="19.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">26.9%</text>
+<text x="172" y="480.06" font-size="21" fill="#1d1d1f" text-anchor="end" xml:space="preserve">华</text>
+<rect x="184" y="461.4" width="310" height="22.2" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="461.4" width="2" height="22.2" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="506" y="479.43" font-size="19.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.2%</text>
+<text x="172" y="517.06" font-size="21" fill="#1d1d1f" text-anchor="end" xml:space="preserve">北</text>
+<rect x="184" y="498.4" width="310" height="22.2" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="498.4" width="2" height="22.2" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="506" y="516.43" font-size="19.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">0.0%</text>
+<rect x="190" y="570" width="340" height="48" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="360" y="601.2" font-size="20" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">选出“巴”，接到末尾</text>
+<path d="M360 538L360 568" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M530 594L672 594L672 107L532 107" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="662" y="356" font-size="18" fill="#b83c0a" text-anchor="end" font-weight="700" xml:space="preserve">再问一次</text>
+</svg>

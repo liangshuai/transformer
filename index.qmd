@@ -1,0 +1,37 @@
+---
+body-classes: book-home
+---
+
+::: {.content-visible when-format="html"}
+::: {.cover-intro}
+::: {.cover-lead}
+一本从零讲清大语言模型的中文书。从“给一段文字，猜下一个字”开始，一步一步写出一个能训练、能说话的 Transformer。
+
+写给程序员，不需要懂 AI，也不需要懂算法。
+:::
+
+::: {.cover-actions}
+[开始阅读](chapters/01.md) [全书目录](#全书目录)
+:::
+
+```{=html}
+{{< include assets/web/cover.svg >}}
+```
+:::
+:::
+
+# 前言 {.unnumbered}
+
+这本书写给会写程序、但没有接触过 AI 和算法的读者。只要写过函数、循环和字典，就具备了阅读它的全部条件。概率、向量、矩阵、导数这些概念，都在用到的那一刻从头讲起，先给具体的数字，再给公式。
+
+全书围绕一个真实的小模型展开。它有 110976 个参数，只用 Python 和 NumPy 写成，不到两分钟就能在普通电脑上训练好，全部代码在仓库的 `mini/` 目录里。前三部准备零件，第四部把零件拼成 Transformer，第五部训练它、打开它、使用它，第六部把它和今天的大模型对照起来。正文里的每一个运行结果，都来自 `examples/` 下可以重跑的脚本。
+
+网页版的每一章都有可以操作的工具，其中凡是用到小模型的，都在你的浏览器里做真实的计算。PDF 和 EPUB 里保留了说明文字和对应的网址。
+
+书稿、代码和工具在 [liangshuai/transformer](https://github.com/liangshuai/transformer) 仓库中以开源方式维护。想继续了解大模型怎样在服务器上高效地运行，可以接着读同一作者的[《SGLang 源码解析》](https://liangshuai.github.io/sglang/)。
+
+::: {.content-visible when-format="html"}
+## 全书目录 {.unnumbered #全书目录}
+
+{{< include _outline.md >}}
+:::

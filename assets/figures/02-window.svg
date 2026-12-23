@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="560" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">往前看几个字，决定了能分清什么</text>
+<text x="28" y="100" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">看前 3 个字</text>
+<rect x="28" y="116" width="50" height="54" rx="6" fill="#eceff3" stroke="#d3d5da" stroke-width="1.5"/>
+<text x="53" y="152" font-size="25" fill="#a7a7ae" text-anchor="middle" xml:space="preserve">下</text>
+<rect x="84" y="116" width="50" height="54" rx="6" fill="#eceff3" stroke="#d3d5da" stroke-width="1.5"/>
+<text x="109" y="152" font-size="25" fill="#a7a7ae" text-anchor="middle" xml:space="preserve">雨</text>
+<rect x="140" y="116" width="50" height="54" rx="6" fill="#eceff3" stroke="#d3d5da" stroke-width="1.5"/>
+<text x="165" y="152" font-size="25" fill="#a7a7ae" text-anchor="middle" xml:space="preserve">了</text>
+<rect x="196" y="116" width="50" height="54" rx="6" fill="#eceff3" stroke="#d3d5da" stroke-width="1.5"/>
+<text x="221" y="152" font-size="25" fill="#a7a7ae" text-anchor="middle" xml:space="preserve">，</text>
+<rect x="252" y="116" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="277" y="152" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">出</text>
+<rect x="308" y="116" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="333" y="152" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">门</text>
+<rect x="364" y="116" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="389" y="152" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">要</text>
+<path d="M430 143L470 143" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="505" y="153.8" font-size="30" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">？</text>
+<text x="62" y="208.2" font-size="20" fill="#1d1d1f" text-anchor="end" xml:space="preserve">穿</text>
+<rect x="74" y="190.8" width="430" height="20.4" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="74" y="190.8" width="215.764" height="20.4" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="516" y="207.6" font-size="18.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">50.2%</text>
+<text x="62" y="242.2" font-size="20" fill="#1d1d1f" text-anchor="end" xml:space="preserve">戴</text>
+<rect x="74" y="224.8" width="430" height="20.4" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="74" y="224.8" width="111.51" height="20.4" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="516" y="241.6" font-size="18.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">25.9%</text>
+<text x="62" y="276.2" font-size="20" fill="#1d1d1f" text-anchor="end" xml:space="preserve">带</text>
+<rect x="74" y="258.8" width="430" height="20.4" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="74" y="258.8" width="102.726" height="20.4" rx="3" fill="#a6b4c4" stroke="none" stroke-width="1.5"/>
+<text x="516" y="275.6" font-size="18.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">23.9%</text>
+<text x="28" y="342" font-size="20" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">看前 7 个字</text>
+<rect x="28" y="358" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="53" y="394" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">下</text>
+<rect x="84" y="358" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="109" y="394" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">雨</text>
+<rect x="140" y="358" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="165" y="394" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">了</text>
+<rect x="196" y="358" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="221" y="394" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">，</text>
+<rect x="252" y="358" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="277" y="394" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">出</text>
+<rect x="308" y="358" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="333" y="394" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">门</text>
+<rect x="364" y="358" width="50" height="54" rx="6" fill="#ffd2bd" stroke="#b83c0a" stroke-width="1.5"/>
+<text x="389" y="394" font-size="25" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">要</text>
+<path d="M430 385L470 385" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="505" y="395.8" font-size="30" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">？</text>
+<text x="62" y="450.2" font-size="20" fill="#1d1d1f" text-anchor="end" xml:space="preserve">带</text>
+<rect x="74" y="432.8" width="430" height="20.4" rx="3" fill="#e7ecf1" stroke="none" stroke-width="1.5"/>
+<rect x="74" y="432.8" width="430" height="20.4" rx="3" fill="#f05a23" stroke="none" stroke-width="1.5"/>
+<text x="516" y="449.6" font-size="18.5" fill="#5f5f65" text-anchor="start" xml:space="preserve">100.0%</text>
+</svg>
