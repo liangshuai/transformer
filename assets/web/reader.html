@@ -93,6 +93,12 @@
     }
   });
 
+  // 运行结果在窄屏上折行显示；按列对齐的表格保持原样，可以左右拖动。
+  if (phone) main.querySelectorAll('pre:not(.sourceCode) > code').forEach(code => {
+    const columns = code.textContent.split('\n').filter(row => /\S {3,}\S/.test(row)).length;
+    if (columns < 3) code.parentElement.classList.add('wrap');
+  });
+
   // 5. 下载菜单是 Quarto 写死的英文。
   document.querySelectorAll('.sidebar-tools-main .dropdown-item').forEach(a => {
     const icon = a.querySelector('i');
