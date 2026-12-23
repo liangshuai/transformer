@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="520" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">坡越缓，步子越小</text>
+<text x="28" y="73" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">固定 b = 1，学习率 0.1，从 w = 2 出发</text>
+<path d="M70 369.634L680 369.634" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="60" y="375.634" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">2</text>
+<path d="M70 284.268L680 284.268" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="60" y="290.268" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">4</text>
+<path d="M70 198.902L680 198.902" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="60" y="204.902" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">6</text>
+<path d="M70 113.537L680 113.537" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="60" y="119.537" font-size="17" fill="#5f5f65" text-anchor="end" xml:space="preserve">8</text>
+<path d="M70 105L70 455L680 455" fill="none" stroke="#3a3a3c" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="132.245" y="481.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">0</text>
+<text x="256.735" y="481.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">0.5</text>
+<text x="381.224" y="481.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">1</text>
+<text x="505.714" y="481.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">1.5</text>
+<text x="630.204" y="481.12" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">2</text>
+<text x="680" y="503" font-size="19" fill="#5f5f65" text-anchor="end" xml:space="preserve">w</text>
+<text x="80" y="121" font-size="18" fill="#5f5f65" text-anchor="start" xml:space="preserve">损失</text>
+<path d="M70.0 343.7L77.3 351.4L84.6 358.8L91.9 366.0L99.3 372.8L106.6 379.4L113.9 385.7L121.2 391.8L128.5 397.5L135.8 403.0L143.1 408.2L150.5 413.1L157.8 417.8L165.1 422.1L172.4 426.2L179.7 430.0L187.0 433.5L194.3 436.8L201.6 439.7L209.0 442.4L216.3 444.8L223.6 447.0L230.9 448.8L238.2 450.4L245.5 451.7L252.8 452.7L260.2 453.4L267.5 453.9L274.8 454.0L282.1 453.9L289.4 453.5L296.7 452.9L304.0 451.9L311.4 450.7L318.7 449.2L326.0 447.4L333.3 445.3L340.6 443.0L347.9 440.4L355.2 437.5L362.6 434.3L369.9 430.8L377.2 427.1L384.5 423.1L391.8 418.8L399.1 414.2L406.4 409.3L413.7 404.2L421.1 398.8L428.4 393.1L435.7 387.1L443.0 380.9L450.3 374.3L457.6 367.5L464.9 360.4L472.3 353.1L479.6 345.4L486.9 337.5L494.2 329.3L501.5 320.8L508.8 312.0L516.1 303.0L523.5 293.7L530.8 284.1L538.1 274.2L545.4 264.0L552.7 253.6L560.0 242.9L567.3 231.9L574.7 220.6L582.0 209.0L589.3 197.2L596.6 185.1L603.9 172.7L611.2 160.0L618.5 147.0L625.8 133.8L633.2 120.3L640.5 106.5L647.8 92.4L655.1 78.1" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M630.204 125.772L361.306 429.857" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M361.306 434.857L296.322 447.908" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M296.322 452.908L280.618 448.962" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M280.618 453.962L276.823 449.024" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<circle cx="630.204" cy="125.772" r="8" fill="#b83c0a" stroke="none" stroke-width="1.5"/>
+<circle cx="361.306" cy="434.857" r="6" fill="#b83c0a" stroke="none" stroke-width="1.5"/>
+<circle cx="296.322" cy="452.908" r="6" fill="#b83c0a" stroke="none" stroke-width="1.5"/>
+<circle cx="280.618" cy="453.962" r="6" fill="#b83c0a" stroke="none" stroke-width="1.5"/>
+<circle cx="276.823" cy="454.024" r="6" fill="#b83c0a" stroke="none" stroke-width="1.5"/>
+<text x="570.204" y="129.772" font-size="20" fill="#1d1d1f" text-anchor="end" font-weight="700" xml:space="preserve">w = 2，坡度 +10.8</text>
+<text x="570.204" y="156.772" font-size="18" fill="#5f5f65" text-anchor="end" xml:space="preserve">退 0.1 × 10.8 = 1.08</text>
+<text x="347.306" y="388.857" font-size="18" fill="#5f5f65" text-anchor="end" xml:space="preserve">w = 0.92，坡度 +2.61</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="620" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">往前算值，往回算坡度</text>
+<text x="28" y="73" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">x = 2，y = 2.1，w = 0.5，b = 1</text>
+<text x="300" y="112" font-size="18" fill="#5f5f65" text-anchor="middle" font-weight="700" xml:space="preserve">值</text>
+<text x="455" y="112" font-size="18" fill="#b83c0a" text-anchor="middle" font-weight="700" xml:space="preserve">坡度</text>
+<rect x="190" y="128" width="160" height="66" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="270" y="155.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">w × x</text>
+<text x="270" y="180.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">= 1.0</text>
+<rect x="410" y="128" width="92" height="66" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="456" y="168.92" font-size="22" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">−0.2</text>
+<path d="M270 194L270 244" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M456 246L456 197" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="470" y="227" font-size="18" fill="#b83c0a" text-anchor="start" xml:space="preserve">× 1</text>
+<rect x="190" y="246" width="160" height="66" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="270" y="273.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">+ b</text>
+<text x="270" y="298.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">= 2.0</text>
+<rect x="410" y="246" width="92" height="66" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="456" y="286.92" font-size="22" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">−0.2</text>
+<path d="M270 312L270 362" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M456 364L456 315" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="470" y="345" font-size="18" fill="#b83c0a" text-anchor="start" xml:space="preserve">× 1</text>
+<rect x="190" y="364" width="160" height="66" rx="8" fill="#d5dee8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="270" y="391.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">− y</text>
+<text x="270" y="416.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">= −0.1</text>
+<rect x="410" y="364" width="92" height="66" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="456" y="404.92" font-size="22" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">−0.2</text>
+<path d="M270 430L270 480" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M456 482L456 433" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="470" y="463" font-size="18" fill="#b83c0a" text-anchor="start" xml:space="preserve">× 2e，即 × (−0.2)</text>
+<rect x="190" y="482" width="160" height="66" rx="8" fill="#cbe5d8" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="270" y="509.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">平方</text>
+<text x="270" y="534.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">= 0.01</text>
+<rect x="410" y="482" width="92" height="66" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="456" y="522.92" font-size="22" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">1</text>
+<rect x="36" y="128" width="96" height="66" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="84" y="155.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">w</text>
+<text x="84" y="180.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">0.5</text>
+<path d="M132 161L188 161" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="36" y="246" width="96" height="66" rx="8" fill="#ffffff" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="84" y="273.56" font-size="21" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">b</text>
+<text x="84" y="298.94" font-size="16.5" fill="#5f5f65" text-anchor="middle" xml:space="preserve">1</text>
+<path d="M132 279L188 279" fill="none" stroke="#3a3a3c" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="600" y="128" width="92" height="66" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="646" y="168.92" font-size="22" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">−0.4</text>
+<path d="M502 161L597 161" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="549" y="150" font-size="18" fill="#b83c0a" text-anchor="middle" xml:space="preserve">× 2</text>
+<text x="646" y="214" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">w 的坡度</text>
+<rect x="600" y="246" width="92" height="66" rx="8" fill="#ffd2bd" stroke="#a7a7ae" stroke-width="1.5"/>
+<text x="646" y="286.92" font-size="22" fill="#1d1d1f" text-anchor="middle" font-weight="700" xml:space="preserve">−0.2</text>
+<path d="M502 279L597 279" fill="none" stroke="#b83c0a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#h)"/>
+<text x="549" y="268" font-size="18" fill="#b83c0a" text-anchor="middle" xml:space="preserve">× 1</text>
+<text x="646" y="332" font-size="17" fill="#5f5f65" text-anchor="middle" xml:space="preserve">b 的坡度</text>
+<text x="270" y="586" font-size="18" fill="#5f5f65" text-anchor="middle" xml:space="preserve">往前：从上到下</text>
+<text x="456" y="586" font-size="18" fill="#b83c0a" text-anchor="middle" xml:space="preserve">往回：从下到上</text>
+</svg>

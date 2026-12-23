@@ -26,6 +26,12 @@ book:
         - chapters/01.md
         - chapters/02.md
         - chapters/03.md
+    - part: "让程序自己找参数"
+      chapters:
+        - chapters/04.md
+        - chapters/05.md
+        - chapters/06.md
+        - chapters/07.md
 
 crossref:
   fig-prefix: 图

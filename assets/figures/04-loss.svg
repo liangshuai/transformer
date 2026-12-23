@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" font-family="system-ui,'PingFang SC','Noto Sans CJK SC',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a3a3c"/></marker><marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b83c0a"/></marker></defs>
+<rect width="720" height="484" fill="#f6f7f8"/>
+<text x="28" y="44" font-size="27" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">损失把六根误差线变成一个数</text>
+<text x="28" y="73" font-size="17" fill="#5f5f65" text-anchor="start" xml:space="preserve">绿点是实测值，橙色竖线是误差</text>
+<text x="32" y="118" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">w = 1，b = 1</text>
+<path d="M62 337.86L332 337.86" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="53" y="343.86" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">1</text>
+<path d="M62 279.721L332 279.721" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="53" y="285.721" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">2</text>
+<path d="M62 221.581L332 221.581" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="53" y="227.581" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">3</text>
+<path d="M62 163.442L332 163.442" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="53" y="169.442" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">4</text>
+<path d="M62 146L62 396L332 396" fill="none" stroke="#3a3a3c" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M62 337.86L323.818 151.814" fill="none" stroke="#1d1d1f" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M102.909 308.791L102.909 308.791" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="102.909" cy="308.791" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M143.818 291.349L143.818 279.721" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="143.818" cy="291.349" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M184.727 279.721L184.727 250.651" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="184.727" cy="279.721" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M225.636 273.907L225.636 221.581" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="225.636" cy="273.907" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M266.545 262.279L266.545 192.512" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="266.545" cy="262.279" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M307.455 239.023L307.455 163.442" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="307.455" cy="239.023" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<text x="143.818" y="419.76" font-size="16" fill="#5f5f65" text-anchor="middle" xml:space="preserve">1</text>
+<text x="225.636" y="419.76" font-size="16" fill="#5f5f65" text-anchor="middle" xml:space="preserve">2</text>
+<text x="307.455" y="419.76" font-size="16" fill="#5f5f65" text-anchor="middle" xml:space="preserve">3</text>
+<text x="32" y="458" font-size="23" fill="#b83c0a" text-anchor="start" font-weight="700" xml:space="preserve">损失 0.7050</text>
+<text x="377" y="118" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="700" xml:space="preserve">w = 0.5，b = 1.2</text>
+<path d="M407 337.86L677 337.86" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="398" y="343.86" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">1</text>
+<path d="M407 279.721L677 279.721" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="398" y="285.721" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">2</text>
+<path d="M407 221.581L677 221.581" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="398" y="227.581" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">3</text>
+<path d="M407 163.442L677 163.442" fill="none" stroke="#dfe1e5" stroke-width="1" stroke-linejoin="round"/>
+<text x="398" y="169.442" font-size="16" fill="#5f5f65" text-anchor="end" xml:space="preserve">4</text>
+<path d="M407 146L407 396L677 396" fill="none" stroke="#3a3a3c" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M407 326.233L668.818 233.209" fill="none" stroke="#1d1d1f" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M447.909 308.791L447.909 311.698" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="447.909" cy="308.791" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M488.818 291.349L488.818 297.163" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="488.818" cy="291.349" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M529.727 279.721L529.727 282.628" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="529.727" cy="279.721" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M570.636 273.907L570.636 268.093" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="570.636" cy="273.907" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M611.545 262.279L611.545 253.558" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="611.545" cy="262.279" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<path d="M652.455 239.023L652.455 239.023" fill="none" stroke="#b83c0a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="652.455" cy="239.023" r="6.5" fill="#1c835f" stroke="none" stroke-width="1.5"/>
+<text x="488.818" y="419.76" font-size="16" fill="#5f5f65" text-anchor="middle" xml:space="preserve">1</text>
+<text x="570.636" y="419.76" font-size="16" fill="#5f5f65" text-anchor="middle" xml:space="preserve">2</text>
+<text x="652.455" y="419.76" font-size="16" fill="#5f5f65" text-anchor="middle" xml:space="preserve">3</text>
+<text x="377" y="458" font-size="23" fill="#b83c0a" text-anchor="start" font-weight="700" xml:space="preserve">损失 0.0079</text>
+</svg>
